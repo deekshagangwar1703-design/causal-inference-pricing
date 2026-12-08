@@ -1,10 +1,10 @@
-Causal Inference & Synthetic Control Engine for Algorithmic Pricing
+# Causal Inference & Synthetic Control Engine for Algorithmic Pricing
 
-Project Overview
+## Project Overview
 
 Our project aims to estimate the actual revenue impact of dynamic pricing changes using causal inference and synthetic control methods.
 
-Project Objectives
+## Project Objectives
 
 * Understand the impact of pricing changes on revenue.
 * Study causal inference techniques.
@@ -12,14 +12,14 @@ Project Objectives
 * Estimate Average Treatment Effect (ATE).
 * Develop an interactive pricing analysis application.
 
-Team Structure
+## Team Structure
 
-* Deeksha 
-* Team Member 2: falak
-* Team Member 3: kanak
-* Team Member 4: yamini 
+** Group leader:** Deeksha 
+** Team Member 2:** falak
+** Team Member 3:** kanak
+** Team Member 4:** yamini 
 
-Technologies
+## Technologies
 
 * Python
 * Pandas
@@ -27,6 +27,6 @@ Technologies
 * EconML
 * Streamlit
 
-Project Status
+## Project Status
 
 Day 1: Repository setup and team coordination.
