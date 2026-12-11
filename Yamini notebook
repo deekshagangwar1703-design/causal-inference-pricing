@@ -11,4 +11,4 @@ treatment = "Treatment"
 confounders = ["Competitor_Price"]  # Pre-treatment confounder (Price is a mediator)
 
 print("Missing values:\n", df[[outcome, treatment] + confounders].isna().sum())
-print("\nData types:\n", df[[outcome, tre
+print("\nData types:\n", df[[outcome,treatment] + confounders].isna().sum())
