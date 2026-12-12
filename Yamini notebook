@@ -1,1 +1,14 @@
 
+
+ (yamini branch -> notebooks/03_double_ml_econml.ipynb):
+python
+import pandas as pd
+
+df = pd.read_csv("https://githubusercontent.com")
+
+outcome = "Revenue"
+treatment = "Treatment"
+confounders = ["Competitor_Price"]  # Pre-treatment confounder (Price is a mediator)
+
+print("Missing values:\n", df[[outcome, treatment] + confounders].isna().sum())
+print("\nData types:\n", df[[outcome,treatment] + confounders].isna().sum())
