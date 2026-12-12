@@ -47,5 +47,5 @@
 ## Reassignment Log (Update Only If Needed)
 
 | Date | Project / Week | Change | Reason |
-| :--- | :--- | :--- | :--- |
+| 2026-12-12 | Project 1 / Week 1 | Deeksha temporarily covering Falak's DoWhy DAG tasks | Falak admitted to hospital |
 | — | — | None | All 4 members active |
