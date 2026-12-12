@@ -20,7 +20,7 @@ base = "https://githubusercontent.com"
 path = "/causal-inference-pricing/main/data/pricing_project1.csv"
 df = pd.read_csv(base + path)
 
-cols = ["Revenue", "Treatment", "Competitor_Price"]
-print("Missing values:\n", df[cols].isna().sum())
+cols =["Revenue","Treatment","Competitor_Price"]
+print("Missing values:\n",df[cols].isna().sum())
 print("\nData types:\n", df[cols].dtypes)
 print("\nSummary stats:\n", df[cols].describe())
