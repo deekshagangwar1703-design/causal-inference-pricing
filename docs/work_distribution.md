@@ -41,9 +41,10 @@
 ### Month 2 Checkpoints
 - **Mid Review (End of Week 2):** Persistent property graph live, embeddings validated, initial clusters found.
 - **Final Review (End of Week 4):** Model + API working, investigator cluster view live, fraud taxonomy report
-
-- ## Reassignment Log (Update Only If Needed)
+ ## Reassignment Log (Update Only If Needed)
 
 | Date | Project / Week | Change | Reason |
 | :--- | :--- | :--- | :--- |
 | 2026-12-12 | Project 1 / Week 1 | Deeksha temporarily covering Falak's DoWhy DAG tasks | Falak admitted to hospital |
+
+| 2026-12-14 | Project 1 / Week 1 | Falak recovered and resumed her DoWhy tasks | Falak discharged from hospital |
