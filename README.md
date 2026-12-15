@@ -30,3 +30,4 @@ Our project aims to estimate the actual revenue impact of dynamic pricing change
 ## Project Status
 
 Day 1: Repository setup and team coordination.
+## Status: Week 1 completed 
