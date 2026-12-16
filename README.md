@@ -31,3 +31,7 @@ Our project aims to estimate the actual revenue impact of dynamic pricing change
 
 Day 1: Repository setup and team coordination.
 ## Status: Week 1 completed 
+## Project Progress Status
+- **Week 1 (Dec 8 – Dec 15):** Completed — Data ingestion, DoWhy causal DAG & confounder identification, pre/post treatment split, and branch setup.
+- **Week 2 (Dec 16 – Dec 22):** In Progress — Synthetic Control donor optimization, pre-treatment MSPE validation, and Double Machine Learning (DML).
+
