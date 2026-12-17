@@ -66,3 +66,29 @@
  "nbformat": 4,
  "nbformat_minor":4
 }
+
+
+import numpy as np
+import pandas as pd
+from sklearn.linear_model import LassoCV, LinearRegression
+from sklearn.model_selection import KFold
+
+part1 = "https://githubusercontent.com"
+part2 = "deekshagangwar1703-design/causal-inference-pricing/main/data/pricing_project1.csv"
+df = pd.read_csv(part1 + part2)
+
+Y = df["Revenue"].values
+T = df["Treatment"].values
+X = df[["Competitor_Price"]].values
+
+kf = KFold(n_splits=4, shuffle=True, random_state=42)
+y_res, t_res = np.zeros_like(Y, dtype=float), np.zeros_like(T, dtype=float)
+
+for train_idx, test_idx in kf.split(X):
+    my = LassoCV(cv=3).fit(X[train_idx], Y[train_idx])
+    mt = LinearRegression().fit(X[train_idx], T[train_idx])
+    y_res[test_idx] = Y[test_idx] - my.predict(X[test_idx])
+    t_res[test_idx] = T[test_idx] - mt.predict(X[test_idx])
+
+theta = np.sum(t_res * y_res) / np.sum(t_res ** 2)
+print("Cross-Fitted DML Treatment Effect Estimate:", round(theta, 2))
