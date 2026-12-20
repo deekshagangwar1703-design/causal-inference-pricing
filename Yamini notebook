@@ -171,3 +171,14 @@ plt.title("Treatment Effect Comparison: Naive vs. Double ML")
 plt.ylabel("Revenue Impact")
 plt.tight_layout()
 plt.show()
+
+
+
+# Mid-Review Double Machine Learning Interpretation Note
+dml_interpretation = """
+Double Machine Learning (DML) Interpretation:
+1. Confounding Adjustment: Cross-fitted residualization isolates the treatment effect from Competitor_Price fluctuations.
+2. Naive vs. DML Comparison: Removing competitor pricing bias yields a cleaner, unbiased Average Treatment Effect (ATE).
+3. Conclusion: DML corroborates the positive revenue impact observed in the Synthetic Control counterfactual.
+"""
+print(dml_interpretation)
