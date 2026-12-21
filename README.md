@@ -34,4 +34,10 @@ Day 1: Repository setup and team coordination.
 ## Project Progress Status
 - **Week 1 (Dec 8 – Dec 15):** Completed — Data ingestion, DoWhy causal DAG & confounder identification, pre/post treatment split, and branch setup.
 - **Week 2 (Dec 16 – Dec 22):** In Progress — Synthetic Control donor optimization, pre-treatment MSPE validation, and Double Machine Learning (DML).
+## Mid-Project Review Key Outputs (End of Week 2)
 
+| Component | Module / Notebook | Key Output |
+| :--- | :--- | :--- |
+| **Causal DAG & Refutation** | `falak:notebooks/01_causal_dag_dowhy.ipynb` | `Competitor_Price` controlled as confounder; passed Random Common Cause, Placebo, and 80% Subset tests |
+| **Synthetic Control Baseline** | `kanak:notebooks/02_synthetic_control.ipynb`, `src/synthetic_control_opt.py` | Constrained SLSQP weights (`w >= 0, sum(w) = 1`) validated with low pre-treatment MSPE & RMSE |
+| **Double Machine Learning** | `Yamini notebook/03_double_ml_econml.ipynb`, `src/dml_estimator.py` | 4-fold cross-fitted DML isolates causal revenue lift from competitor pricing bias |
