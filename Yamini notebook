@@ -207,3 +207,9 @@ baseline_rev = df[df["Treatment"] == 0]["Revenue"].mean()
 pct_lift = (dml_ate / baseline_rev) * 100
 
 print(f"DML Adjusted ATE: {dml_ate:.2f} | Percentage Revenue Lift: {pct_lift:.2f}%")
+
+
+# ==========================================
+# Week 2 Final Wrap-Up: Double ML Status
+# ==========================================
+print("Week 2 Status: Completed — Cross-fitted Double Machine Learning (DML) ATE verified.")
