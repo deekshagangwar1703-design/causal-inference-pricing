@@ -14,7 +14,7 @@ Our project aims to estimate the actual revenue impact of dynamic pricing change
 
 ## Team Structure
 
-* ** Group leader:** Deeksha
+* ** Group leader: ** Deeksha
 * ** Team Member 2:** Falak
 * ** Team Member 3:** Kanak
 * ** Team Member 4:** Yamini 
