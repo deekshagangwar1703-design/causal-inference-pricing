@@ -14,10 +14,10 @@ Our project aims to estimate the actual revenue impact of dynamic pricing change
 
 ## Team Structure
 
-** Group leader:** Deeksha 
-** Team Member 2:** falak
-** Team Member 3:** kanak
-** Team Member 4:** yamini 
+* ** Group leader: ** Deeksha
+* ** Team Member 2:** Falak
+* ** Team Member 3:** Kanak
+* ** Team Member 4:** Yamini 
 
 ## Technologies
 
@@ -29,8 +29,8 @@ Our project aims to estimate the actual revenue impact of dynamic pricing change
 
 ## Project Status
 
-Day 1: Repository setup and team coordination.
 ## Status: Week 1 completed 
+**current Status:** Week 2 tasks completed & Mid-Project Review ready.
 ## Project Progress Status
 - **Week 1 (Dec 8 – Dec 15):** Completed — Data ingestion, DoWhy causal DAG & confounder identification, pre/post treatment split, and branch setup.
 - **Week 2 (Dec 16 – Dec 22):** Completed — Synthetic Control donor optimization, pre-treatment MSPE validation, and Double Machine Learning (DML).
