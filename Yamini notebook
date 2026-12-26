@@ -282,3 +282,31 @@ for folds in:
         t_res[te] = T[te] - LinearRegression().fit(X[tr], T[tr]).predict(X[te])
     ate = float(np.sum(t_res * y_res) / np.sum(t_res ** 2))
     print(f"{folds}-Fold Cross-Validated DML ATE: {ate:.2f}")
+
+
+
+import numpy as np
+import pandas as pd
+from sklearn.linear_model import LassoCV, LinearRegression
+from sklearn.model_selection import KFold
+
+part1 = "https://githubusercontent.com"
+part2 = "deekshagangwar1703-design/causal-inference-pricing/main/data/pricing_project1.csv"
+df = pd.read_csv(part1 + part2)
+
+def estimate_dml(sub_df, n_splits=3):
+    Y, T, X = sub_df["Revenue"].values, sub_df["Treatment"].values, sub_df[["Competitor_Price"]].values
+    kf = KFold(n_splits=n_splits, shuffle=True, random_state=42)
+    y_res, t_res = np.zeros_like(Y, dtype=float), np.zeros_like(T, dtype=float)
+    for tr, te in kf.split(X):
+        y_res[te] = Y[te] - LassoCV(cv=3).fit(X[tr], Y[tr]).predict(X[te])
+        t_res[te] = T[te] - LinearRegression().fit(X[tr], T[tr]).predict(X[te])
+    return float(np.sum(t_res * y_res) / np.sum(t_res ** 2))
+
+med = df["Competitor_Price"].median()
+rows = [
+    {"Segment": "Overall Population (ATE)", "Effect_Estimate": round(estimate_dml(df, 4), 2)},
+    {"Segment": "High Competitor Price (CATE)", "Effect_Estimate": round(estimate_dml(df[df["Competitor_Price"] >= med]), 2)},
+    {"Segment": "Low Competitor Price (CATE)", "Effect_Estimate": round(estimate_dml(df[df["Competitor_Price"] < med]), 2)},
+]
+print(pd.DataFrame(rows).to_string(index=False))
