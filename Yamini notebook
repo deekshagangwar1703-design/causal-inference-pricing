@@ -310,3 +310,8 @@ rows = [
     {"Segment": "Low Competitor Price (CATE)", "Effect_Estimate": round(estimate_dml(df[df["Competitor_Price"] < med]), 2)},
 ]
 print(pd.DataFrame(rows).to_string(index=False))
+
+# ==========================================
+# Week 3 Final Wrap-Up: CATE & CV Status
+# ==========================================
+print("Week 3 Status: Completed — Subgroup CATE across competitor price tiers and 3-fold vs. 5-fold DML stability verified.")
