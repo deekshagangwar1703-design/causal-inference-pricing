@@ -315,3 +315,6 @@ print(pd.DataFrame(rows).to_string(index=False))
 # Week 3 Final Wrap-Up: CATE & CV Status
 # ==========================================
 print("Week 3 Status: Completed — Subgroup CATE across competitor price tiers and 3-fold vs. 5-fold DML stability verified.")
+
+
+print("Week 3 Status: Completed — Overall ATE, subgroup CATE, and k-fold cross-validation reliability verified.")
