@@ -34,8 +34,8 @@ Our project aims to estimate the actual revenue impact of dynamic pricing change
 ## Project Progress Status
 - **Week 1 (Dec 8 – Dec 15):** Completed — Data ingestion, DoWhy causal DAG & confounder identification, pre/post treatment split, and branch setup.
 - **Week 2 (Dec 16 – Dec 22):** Completed — Synthetic Control donor optimization, pre-treatment MSPE validation, and Double Machine Learning (DML).
--  - **Week 3 (Dec 23 – Dec 29):** Completed — ATE & subgroup CATE quantification across competitor price tiers, placebo-in-space/time & leave-one-donor-out sensitivity checks, and k-fold cross-validation reliability diagnostics.
--
+- **Week 3 (Dec 23 – Dec 29):** Completed — ATE & subgroup CATE quantification across competitor price tiers, placebo-in-space/time & leave-one-donor-out sensitivity checks, and k-fold cross-validation reliability diagnostics.
+
 ## Mid-Project Review Key Outputs (End of Week 2)
 
 | Component | Module / Notebook | Key Output |
